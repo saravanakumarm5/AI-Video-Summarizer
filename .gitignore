@@ -1,0 +1,22 @@
+# Environment files (keep examples)
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Next.js (see also frontend/.gitignore)
+node_modules/
+.next/
+out/
+
+# OS / editor / logs
+.DS_Store
+Thumbs.db
+*.log
